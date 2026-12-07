@@ -1,4 +1,4 @@
-FROM ghcr.io/cyber-dojo-languages/kotlin:a6e870f
+FROM ghcr.io/cyber-dojo-languages/kotlin:7716ee0@sha256:c7c8d164a8007d8e82a2cf1d710d3d3d347fb9d7b31e225782ac6f255b49daaa
 LABEL maintainer=jon@jaggersoft.com
 
 # maven resolves the newest jars named in pom.xml into /kotlin at build time.
